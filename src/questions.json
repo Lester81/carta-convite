@@ -1,0 +1,26 @@
+[
+  {
+    "id": "nome",
+    "label": "Nome completo do convidado",
+    "placeholder": "Digite o nome completo",
+    "hint": "Informe o nome completo conforme documento oficial."
+  },
+  {
+    "id": "nacionalidade",
+    "label": "Nacionalidade",
+    "placeholder": "Digite a nacionalidade",
+    "hint": "Exemplo: Brasileira, Portuguesa, etc."
+  },
+  {
+    "id": "documento",
+    "label": "Número do documento de identificação",
+    "placeholder": "Digite o número do documento",
+    "hint": "Informe o número do passaporte ou outro documento válido."
+  },
+  {
+    "id": "endereco",
+    "label": "Endereço em Portugal",
+    "placeholder": "Digite o endereço completo",
+    "hint": "Inclua rua, número, cidade e código postal."
+  }
+]
