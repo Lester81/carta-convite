@@ -1,6 +1,22 @@
 {
-  "cabecalho": "TERMO DE RESPONSABILIDADE (MODELO 4)\nAgência para a Integração, Migrações e Asilo (AIMA)",
-  "introducao": "Eu, {nome}, nacionalidade {nacionalidade}, portador(a) do documento {documento}, residente em {endereco}, declaro para os devidos fins...",
-  "corpo": "Declaro que assumo total responsabilidade pela estadia do(a) convidado(a) em território português, comprometendo-me a garantir sua manutenção, alojamento e retorno ao país de origem, conforme as normas vigentes.",
-  "fecho": "Por ser verdade, firmo o presente termo."
+  "responsibility_declaration": {
+    "pt": "Declara que se responsabiliza pelo cidadão infra no que respeita às condições de estada em Território Nacional, às despesas de afastamento, se necessário, e ao cumprimento da legislação em vigor em Portugal.",
+    "en": "Declares oneself responsible for the following citizen, concerning the conditions of the stay within Portuguese territory, the removal expenses, if applicable, and the observance of the Portuguese legislation.",
+    "fr": "Déclare être responsable du citoyen suivant en ce qui concerne les conditions de séjour sur le territoire portugais, les frais d'éloignement, s'il y a lieu, et l'accomplissement de la législation en vigueur au Portugal."
+  },
+  "data_collection_notice": {
+    "pt": "Para os efeitos previstos no parágrafo anterior, toma conhecimento que os seus dados pessoais acima constantes são recolhidos pela Agência para a Integração, Migrações e Asilo (AIMA, I.P.) para efeitos de instrução do processo de concessão de autorização de residência.",
+    "en": "For the purposes set out in the previous paragraph, you acknowledge that your personal data listed above is collected by the Agency for Integration, Migration and Asylum (AIMA, I.P.) for the purpose of processing the residence permit application.",
+    "fr": "Aux fins énoncées au paragraphe précédent, vous reconnaissez que vos données personnelles énumérées ci-dessus sont collectées par l'Agence pour l'Intégration, les Migrations et l'Asile (AIMA, I.P.) aux fins de l'instruction de la demande d'autorisation de séjour."
+  },
+  "legal_validity_clause": {
+    "pt": "Para que este documento tenha plena validade legal, é obrigatório que a assinatura do(s) signatário(s) seja reconhecida por entidade legalmente prevista.",
+    "en": "For this document to have full legal validity, it is mandatory that the signature of the signatory(s) be recognized by a legally established entity.",
+    "fr": "Pour que ce document ait pleine validité juridique, il est obligatoire que la signature du ou des signataires soit reconnue par une entité légalement établie."
+  },
+  "executive_title_notice": {
+    "pt": "Este Termo de Responsabilidade constitui título executivo.",
+    "en": "This Term of Responsibility constitutes an executive title.",
+    "fr": "Ce Mandat de Responsabilité constitue un titre exécutif."
+  }
 }
